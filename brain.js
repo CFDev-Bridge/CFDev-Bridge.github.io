@@ -17,7 +17,7 @@ const NOTES = Object.freeze([
   { id: "dev", label: "Desarrollo", kind: "hub", detail: "Aplicaciones web, móviles y bases de datos", href: SECTION.stack },
   { id: "gis", label: "GIS", kind: "hub", detail: "Geoportal, capas geoespaciales y dashboards de obras", href: SECTION.stack },
   { id: "gad", label: "GAD Ambato", kind: "hub", detail: "Analista desde 09/2024 · practicante de software 2022 – 2024", href: SECTION.experiencia },
-  { id: "edu", label: "Formación", kind: "hub", detail: "2 títulos · doble titulación internacional · 2 diplomados", href: SECTION.formacion },
+  { id: "edu", label: "Formación", kind: "hub", detail: "2 títulos registrados en SENESCYT", href: SECTION.formacion },
 
   { id: "python", label: "Python", kind: "tool", detail: "8 reportes automatizados: de 48 h a 3 min", href: SECTION.stack },
   { id: "sql", label: "SQL", kind: "tool", detail: "Consultas y modelado de datos", href: SECTION.stack },
@@ -61,8 +61,7 @@ const NOTES = Object.freeze([
   { id: "amortizacion", label: "Simulador de amortización", kind: "project", detail: "Métodos francés y alemán", href: SECTION.proyectos },
   { id: "opencode", label: "OpenCode-DevEnv", kind: "project", detail: "Entorno de desarrollo reproducible con Docker", href: SECTION.proyectos },
 
-  { id: "magister", label: "Magíster Big Data", kind: "edu", detail: "Universidad del Pacífico · doble titulación con Andorra", href: SECTION.formacion },
-  { id: "diplomados", label: "Diplomados de Experto", kind: "edu", detail: "Procesamiento y Análisis de Datos · IA y Sistemas Cognitivos", href: SECTION.formacion },
+  { id: "magister", label: "Magíster Big Data", kind: "edu", detail: "Universidad del Pacífico · 2026", href: SECTION.formacion },
   { id: "ingenieria", label: "Ingeniería de Software", kind: "edu", detail: "Universidad Técnica de Ambato · 2019 — 2024", href: SECTION.formacion },
 ]);
 
@@ -74,7 +73,7 @@ const LINKS = Object.freeze([
   ["dev", "js"], ["dev", "php"], ["dev", "flutter"], ["dev", "reactnative"], ["dev", "java"], ["dev", "git"], ["dev", "rest"],
   ["gis", "arcgis-server"], ["gis", "arcgis-online"], ["gis", "arcgis-dash"],
   ["gad", "analista"], ["gad", "practicante"],
-  ["edu", "magister"], ["edu", "diplomados"], ["edu", "ingenieria"],
+  ["edu", "magister"], ["edu", "ingenieria"],
   ["analista", "powerbi"], ["analista", "arcgis-dash"], ["analista", "python"],
   ["practicante", "apex"], ["practicante", "arcgis-server"], ["practicante", "java"],
   ["practicante", "js"], ["practicante", "php"], ["practicante", "flutter"], ["practicante", "reactnative"], ["practicante", "powerbi"],
@@ -85,7 +84,6 @@ const LINKS = Object.freeze([
   ["amortizacion", "java"],
   ["opencode", "docker"], ["opencode", "git"], ["dev", "docker"],
   ["magister", "series"], ["magister", "deep"], ["magister", "bigdata"],
-  ["diplomados", "python"], ["diplomados", "deep"],
 ]);
 
 const KIND_LABEL = Object.freeze({
